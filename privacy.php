@@ -78,7 +78,7 @@ renderHeader("Privacy Policy | Masterton Roofing");
                 If you have any questions about this Privacy Policy, please contact us at:
                 <br><br>
                 <strong>Masterton Roofing</strong><br>
-                Email: <a href="mailto:lee@mastertonroofing.com" class="text-bg-mr-blue hover:underline">info@mastertonroofing.co.uk</a>
+                Email: <a href="mailto:lee@mastertonroofing.com" class="text-bg-mr-blue hover:underline">lee@mastertonroofing.com</a>
             </p>
         </section>
     </div>

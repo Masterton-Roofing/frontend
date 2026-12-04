@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MiggyBot Inspection Report</title>
+</head>
+<body>
+<h1>MiggyBot Inspection Report</h1>
+<p><strong>Status:</strong> Issues found</p>
+<h2>Commit</h2>
+<p>Inspected commit: <code>b09ae1e9c6da6e8dec286a4ea48e3478de1e4269</code></p>
+<p>Commit author or push sender: meowcat767</p>
+<p>Push sender: meowcat767</p>
+<p>Project: Masterton-Roofing/frontend</p>
+<p>Configured language: PHP</p>
+<p>Generated in UTC: 2026-12-04T18:49:58.547Z</p>
+<h2>Summary</h2>
+<ul>
+<li>Files discovered: 148</li>
+<li>Files inspected: 61</li>
+<li>Errors: 7</li>
+<li>Warnings: 3</li>
+<li>Informational findings: 25</li>
+</ul>
+<h2>Check results</h2>
+<ul>
+    <li>
+      <strong>PHP syntax (PASSED)</strong>
+      <p>60 of 60 PHP files were syntax-checked; 0 syntax errors were found.</p>
+    </li>
+
+    <li>
+      <strong>Local assets (FAILED)</strong>
+      <p>Local image, stylesheet and JavaScript references were resolved against the inspected commit.</p>
+    </li>
+
+    <li>
+      <strong>HTML structure (PASSED)</strong>
+      <p>Basic document structure, titles, alt attributes and duplicate IDs were checked.</p>
+    </li>
+
+    <li>
+      <strong>Repository hygiene (WARNING)</strong>
+      <p>Empty files and unusually large files were identified.</p>
+    </li>
+
+    <li>
+      <strong>Spelling (UNAVAILABLE)</strong>
+      <p>A reliable Worker-compatible spelling checker and project dictionary are not configured.</p>
+    </li></ul>
+<h2>Findings</h2>
+<ul>
+    <li>
+      <strong>WARNING: Large file</strong>
+      <p>php.zip</p>
+      <p>File size is 36160267 bytes.</p>
+      <p><strong>Suggested fix:</strong> Compress or split unusually large content where practical.</p>
+    </li>
+
+    <li>
+      <strong>WARNING: Large file</strong>
+      <p>public/img/gallery/Leeds.jpg</p>
+      <p>File size is 6650483 bytes.</p>
+      <p><strong>Suggested fix:</strong> Compress or split unusually large content where practical.</p>
+    </li>
+
+    <li>
+      <strong>WARNING: Large file</strong>
+      <p>public/img/gallery/Sydenham.jpg</p>
+      <p>File size is 6399090 bytes.</p>
+      <p><strong>Suggested fix:</strong> Compress or split unusually large content where practical.</p>
+    </li>
+
+    <li>
+      <strong>ERROR: Missing image</strong>
+      <p>blog.php:40</p>
+      <p>Referenced file &quot;&lt;?php echo htmlspecialchars($post[&#39;image&#39;]); ?&gt;&quot; does not exist in this commit.</p>
+      <p><strong>Suggested fix:</strong> Check the path, filename and letter casing.</p>
+    </li>
+
+    <li>
+      <strong>ERROR: Missing image</strong>
+      <p>gallery.php:29</p>
+      <p>Referenced file &quot;/public/img/gallery/&lt;?php echo htmlspecialchars($img[&#39;file&#39;]); ?&gt;&quot; does not exist in this commit.</p>
+      <p><strong>Suggested fix:</strong> Check the path, filename and letter casing.</p>
+    </li>
+
+    <li>
+      <strong>ERROR: Missing image</strong>
+      <p>php/Components/SolutionArticle.php:44</p>
+      <p>Referenced file &quot;&lt;?php echo $videoUrl; ?&gt;&quot; does not exist in this commit.</p>
+      <p><strong>Suggested fix:</strong> Check the path, filename and letter casing.</p>
+    </li>
+
+    <li>
+      <strong>ERROR: Missing image</strong>
+      <p>php/Components/SolutionArticle.php:99</p>
+      <p>Referenced file &quot;&lt;?php echo $img; ?&gt;&quot; does not exist in this commit.</p>
+      <p><strong>Suggested fix:</strong> Check the path, filename and letter casing.</p>
+    </li>
+
+    <li>
+      <strong>ERROR: Missing stylesheet</strong>
+      <p>php/Layout/Main.php:130</p>
+      <p>Referenced file &quot;&quot;&quot; does not exist in this commit.</p>
+      <p><strong>Suggested fix:</strong> Check the path, filename and letter casing.</p>
+    </li>
+
+    <li>
+      <strong>ERROR: Missing image</strong>
+      <p>php/Layout/SolutionPageBase.php:20</p>
+      <p>Referenced file &quot;&lt;?php echo htmlspecialchars($params[&#39;heroVideo&#39;]); ?&gt;&quot; does not exist in this commit.</p>
+      <p><strong>Suggested fix:</strong> Check the path, filename and letter casing.</p>
+    </li>
+
+    <li>
+      <strong>ERROR: Missing image</strong>
+      <p>scripts/generate_blog.php:50</p>
+      <p>Referenced file &quot;{$image}&quot; does not exist in this commit.</p>
+      <p><strong>Suggested fix:</strong> Check the path, filename and letter casing.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/corner.png</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/corner2.png</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/gallery/Appleslade.jpg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/gallery/Brunswick.jpg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/gallery/Emberly Grace.jpg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/gallery/First Avenue.jpg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/gallery/Grosvenor.jpg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/gallery/Horsham.jpg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/gallery/Kinsman Mews.jpg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/gallery/Leeds.jpg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/gallery/Lidsey.jpg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/gallery/Millbrook Tesco.jpeg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/gallery/Oakfield.jpg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/gallery/Sydenham.jpg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/gallery/Weybridge.jpg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/gallery/Woodcote Valley.jpeg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/gallery/weybridge terrace.jpg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/hero.jpg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/hs.png</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/icn/facebook.png</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/maz.jpg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/pvc-adh.png</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/roberto.jpeg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/img/vcl.jpg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li>
+
+    <li>
+      <strong>INFO: Potentially unused asset</strong>
+      <p>public/vite.svg</p>
+      <p>This asset was not referenced by any inspected markup file.</p>
+      <p><strong>Suggested fix:</strong> Confirm it is used by dynamic code or remove it if obsolete.</p>
+    </li></ul>
+<p>Generated automatically by MiggyBot. MiggyBot developed @ Masterton Roofing.</p>
+</body>
+</html>

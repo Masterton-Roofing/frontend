@@ -1,0 +1,4 @@
+project: Masterton-Roofing/frontend
+language: PHP
+branch: main
+enabled: true
